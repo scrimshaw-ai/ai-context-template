@@ -19,11 +19,11 @@ Copy the `business-vault/` folder directly into **Google Drive**, **OneDrive**, 
 
 ## How to Connect This Folder to Your AI Tool
 
-1. **Projects / Workspaces / Gems (Recommended):**
+1. **Projects / Workspaces / Skills (Recommended):**
    - **ChatGPT Projects:** Create a Project → upload `COMPANY-PROFILE.md`, `STATE.md`, `DECISIONS.md`, and any active SOPs as Project files.
    - **Claude Projects:** Create a Project → attach the files to Project Knowledge (or connect Google Drive).
-   - **Gemini Gems:** Create a Gem → attach the files from Google Drive or upload them directly.
-   - **Grok:** Upload the files into a dedicated Workspace / thread when starting work.
+   - **Gemini Skills:** Create a Skill (replacing personal Gems) → attach the files from Google Drive or upload them directly.
+   - **Grok:** Upload the files into a dedicated Workspace / Project when starting work.
 2. **One-off chats:** Attach `COMPANY-PROFILE.md` and `STATE.md` at the start of any chat, and tell the AI: *"Read these files first before answering."*
 3. **Switching platforms:** Because these are plain Markdown files you own, moving from one AI tool to another takes two minutes — just upload the same folder.
 

@@ -13,6 +13,7 @@ Works with **Antigravity, Claude Code, Codex, Grok Build** (code repos) and **Ch
 | **[`brain-hub/`](brain-hub/)** | You manage **multiple repos, tracks, or AI bots** and want one single source of truth | Multi-repo founders, operators running multiple bots/assistants | Private Git repo (e.g., `<org>-brain`) outside cloud sync |
 | **[`code-project/`](code-project/)** | You are building or maintaining a software repo, script, or data pipeline with coding agents | Developers, technical founders, data teams | Local Git folder **outside** cloud sync (e.g., `~/dev/` or `~/Documents/GitHub/`) |
 | **[`business-vault/`](business-vault/)** | You want a portable, plain-English "context vault" for daily operations, writing, and SOPs | Small-business owners, solo operators, non-technical teams | Copy directly into **Google Drive, OneDrive**, or a plain local folder |
+| **[`guides/`](guides/)** | You want plain-English reference guides, tool comparisons, and decision trees for choosing simple AI & automation workflows | Small-business operators, solo consultants, non-technical teams | Read directly on GitHub or share individual `.md` guides with staff |
 
 > **Storage rule:** Keep local Git repositories **outside** iCloud Drive, OneDrive, or Dropbox synced folders — cloud sync corrupts `.git` internals and causes lock conflicts. Use GitHub for code sync, and copy `business-vault/` directly into Google Drive or OneDrive for non-technical workflows.
 
@@ -81,4 +82,12 @@ ai-context-template/
     ├── STATE.md
     ├── DECISIONS.md
     └── SOP-TEMPLATE.md
+└── guides/
+    ├── README.md
+    ├── 01-tier-model-and-simplicity-rule.md
+    ├── 02-data-privacy-and-safe-ai.md
+    ├── 03-chat-platforms-compared.md
+    ├── 04-data-cleanup-decision-tree.md
+    ├── 05-automation-plumbing-compared.md
+    └── 06-tier-1-workflow-patterns.md
 ```
