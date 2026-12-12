@@ -2,11 +2,21 @@
 
 Universal operating rules for any coding agent working in this repository (Antigravity, Claude Code, Codex, Grok Build, etc.).
 
+## 0. Multi-Repo Hub Pointer (Optional — "Brain" Pattern)
+> If this repository is part of a multi-repo setup using a central private `brain-hub` repo, uncomment and customize this block, then omit local duplicates of business/personal `PROFILE.md` and cross-project `STATE.md`:
+>
+> ```markdown
+> ## Shared memory & cross-project context
+> Cross-project strategy, business/legal status, and settled decisions live in the private hub **`[ORG/BRAIN-REPO]`** (local: `~/Documents/GitHub/[BRAIN-REPO]`).
+> - Read `STATE.md`, `PROFILE.md`, `DECISIONS.md`, and `tracks/[TRACK].md` there before acting on strategy, positioning, or priorities.
+> - Keep this repo's docs focused on technical architecture, deploy steps, and repo-local progress — never copy private compliance or personal notes into code repos.
+> ```
+
 ## 1. Read Context First
 Before proposing changes, writing code, or running commands, read in order:
-1. `PROFILE.md` — Project purpose, stack, environments, and hard constraints.
-2. `STATE.md` — Current active focus, blockers, and next actions.
-3. `DECISIONS.md` — Settled architectural and product choices (do not re-litigate unless asked).
+1. `PROFILE.md` *(or central brain `PROFILE.md`)* — Project purpose, stack, environments, and hard constraints.
+2. `STATE.md` *(or central brain `STATE.md` + local `docs/PROGRESS.md`)* — Current active focus, blockers, and next actions.
+3. `DECISIONS.md` *(or central brain `DECISIONS.md`)* — Settled architectural and product choices (do not re-litigate unless asked).
 
 ## 2. Scope & Code Hygiene
 - Keep changes tightly scoped to the user's current request.
