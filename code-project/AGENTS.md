@@ -7,7 +7,7 @@ Universal operating rules for any coding agent working in this repository (Antig
 >
 > ```markdown
 > ## Shared memory & cross-project context
-> Cross-project strategy, business/legal status, and settled decisions live in the private hub **`[ORG/BRAIN-REPO]`** (local: `~/Documents/GitHub/[BRAIN-REPO]`).
+> Cross-project strategy, business/legal status, and settled decisions live in the private hub **`[ORG/BRAIN-REPO]`** (local: `~/Developer/[BRAIN-REPO]`).
 > - Read `STATE.md`, `PROFILE.md`, `DECISIONS.md`, and `tracks/[TRACK].md` there before acting on strategy, positioning, or priorities.
 > - Keep this repo's docs focused on technical architecture, deploy steps, and repo-local progress — never copy private compliance or personal notes into code repos.
 > ```
