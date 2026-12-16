@@ -7,7 +7,7 @@ Central private project-management and shared-context hub for all repositories, 
 
 ## Resume work without the old chats
 
-Start with the latest synced hub. Read `PROFILE.md` for boundaries, `STATE.md` for priorities and the relevant entries in `DECISIONS.md` for why. If the hub is unavailable, ask for access or a current excerpt rather than guessing.
+Check Git status and compare with the remote in this hub and any repo you need. Preserve local edits and resolve divergence before relying on a stale copy. Read `PROFILE.md` for boundaries, `STATE.md` for priorities, and the relevant entries in `DECISIONS.md` for why. If the hub is unavailable, ask for access or a current excerpt rather than guessing. Keep local clones side by side in your development folder (for example, `~/Developer` on Mac or your projects folder on PC).
 
 Use this README to map workspaces to existing sources, not to summarize their status. For example:
 
@@ -19,6 +19,7 @@ Use this README to map workspaces to existing sources, not to summarize their st
 **Closeout:** Update each changed fact in its owning source only. In `STATE.md`, replace stale priorities with the next action and a pointer, not a copy of the checklist. Record a durable decision once in `DECISIONS.md`. Skip unchanged files. Sync approved changes before switching machines; flag anything still local. Bot write limits still apply.
 
 ## Repo map
+- `AGENTS.md` / `CLAUDE.md` — Thin pointer shims to `README.md` (no duplicated rules; verify tool discovery—some agents read `AGENTS.md` natively, Claude Code imports it via `@AGENTS.md`, and Gemini CLI can point to it via `.gemini/settings.json`).
 - `STATE.md` — Priorities and next actions; point to the checklist or tracker that owns completion.
 - `PROFILE.md` — Shared bio/org info, schedule, compliance, and privacy boundaries
 - `DECISIONS.md` — Append-only dated log of settled choices (newest at top)
@@ -36,7 +37,7 @@ Use this README to map workspaces to existing sources, not to summarize their st
 ## Canonical `AGENTS.md` pointer block (paste at top of every satellite code repo)
 ```markdown
 ## Shared memory & cross-project context
-Cross-project strategy, business/legal status, and settled decisions live in the private hub **`[ORG/BRAIN-REPO]`** (local: `~/Developer/[BRAIN-REPO]`).
-- Start with the hub `README.md` and follow its workspace map. If unavailable, ask for the relevant excerpt.
+For work affecting strategy, priorities, positioning, business rules, or cross-project scope, start with the private hub **`[ORG/BRAIN-REPO]`** (`README.md` in the adjacent clone; if unavailable, ask for the relevant excerpt).
+- Self-contained technical fixes stay in this repo.
 - Keep this repo's docs focused on technical architecture, deploy steps, and repo-local progress — never copy private compliance or personal notes into code repos.
 ```

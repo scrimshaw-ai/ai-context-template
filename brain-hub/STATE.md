@@ -1,5 +1,4 @@
 # Current priorities
-Last reviewed: [YYYY-MM-DD]
 
 **Focus:** [One outcome. Identify paused work only if it changes what to do next.]
 

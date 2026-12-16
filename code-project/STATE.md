@@ -1,6 +1,7 @@
 # Project State
 
-**Last updated:** [YYYY-MM-DD]  
+Use this file in standalone repos only (omit it when a shared brain hub owns priorities).
+
 **Branch:** `[BRANCH NAME]`  
 **Environment status:** [e.g., Production live on vX.Y; local changes uncommitted]
 
@@ -11,11 +12,9 @@
 - [BLOCKER 1 — what is blocked and what unblocks it, or "None."]
 - [OPEN QUESTION — decision needed from owner before proceeding.]
 
-## Top 3 Next Actions
+## Next Actions (up to three)
 1. [IMMEDIATE NEXT STEP — specific, small, and verifiable.]
 2. [SECOND STEP]
 3. [THIRD STEP]
 
-## Recently Completed
-- [YYYY-MM-DD] [Short bullet of completed & verified work.]
-- [YYYY-MM-DD] [Keep only the last 3–5 milestones here; archive older history in git log.]
+Replace stale entries when priorities change; let Git history track completed work.
