@@ -1,18 +1,8 @@
-# tracks/[track-name].md
+# [Track] — optional bot report
 
-**Track:** [Track name and live domain]  
-**Repo(s):** `[ORG/REPO]` (code and technical deploy docs live there; reference only)  
-**Bot owner:** [Bot name] (writes only to this file)  
-**Status as of [YYYY-MM-DD]:** [1–2 sentence snapshot.]
+Report date: [YYYY-MM-DD] · Owner: [bot] · Source: [link to the authoritative record]
 
-## Current status
-- **Live / Deployed:** [URL, hosting platform, key config pointer.]
-- **Positioning / Scope:** [Core value prop and anti-drift guardrails.]
-- **Open work / PRs:** [Active branches or PRs worth knowing about.]
+- Observation: [What changed since the last review? Cite the evidence.]
+- Recommendation: [What needs a human decision or action?]
 
-## Blockers & gates
-- [Current blocker or "None."]
-
-## Next actions
-- [Action 1]
-- [Action 2]
+Replace the previous report. Do not maintain another checklist here. When the bot is paused this is historical context only.

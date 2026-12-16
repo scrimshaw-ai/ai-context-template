@@ -39,7 +39,7 @@ Before we wrap up, give me a concise 5-bullet session closeout:
 2. New decisions / pivots — any choices we settled on and why.
 3. Current blockers / open questions — anything still waiting on me or someone else.
 4. Next action — the single concrete step to pick up next time.
-5. Target file & ready-to-paste update — exact updated text for STATE.md (and a dated line for DECISIONS.md, if needed).
+5. What actually changed? Give me an edit for each affected original file, or say “no update.” Avoid copying a task list into STATE.md.
 ```
 
-Paste bullet #5 back into `STATE.md` (and `DECISIONS.md` if applicable), save the file, and re-upload/sync it to your AI project.
+Apply approved edits only to the originals. Uploaded copies are snapshots: replace stale attachments before relying on them. Share only the minimum needed. If you already use a private brain hub, link to it instead of maintaining a second set of shared facts.

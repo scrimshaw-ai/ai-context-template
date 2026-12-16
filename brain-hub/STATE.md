@@ -1,19 +1,11 @@
-# STATE.md
-Last updated: [YYYY-MM-DD]
+# Current priorities
+Last reviewed: [YYYY-MM-DD]
 
-## Active Focus (Primary: [Track A] | Background: [Track B])
-- **[Track A] (`[repo-or-domain]`):** [2–3 lines summarizing current live status and immediate priority.]
-- **[Track B] (`[repo-or-domain]`):** [1–2 lines summarizing background track status.]
+**Focus:** [One outcome. Identify paused work only if it changes what to do next.]
 
-## Current Blockers & Gates
-- **[Blocker / Gate 1]:** [What is waiting and what unblocks it.]
-- **[Deadline / Dependency]:** [Date and impact, or "None."]
+## Next actions (up to three)
+1. [Do what next?] → [Link to the checklist or tracker that owns completion.]
+2. [Next action] → [Source]. Blocked by [dependency, if applicable].
+3. [Next action] → [Source].
 
-## Top 3 Next Actions
-1. [Concrete, verifiable action #1.]
-2. [Concrete, verifiable action #2.]
-3. [Concrete, verifiable action #3.]
-
-## Recently Completed
-- [[YYYY-MM-DD]] [Short bullet of completed milestone.]
-- [[YYYY-MM-DD]] [Keep the last 5–8 items here; archive durable choices in `DECISIONS.md`.]
+Replace stale entries rather than appending session logs. Leave this file alone when priorities have not changed.

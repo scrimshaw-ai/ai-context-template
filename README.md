@@ -25,8 +25,8 @@ When you only have **one** project, keep `AGENTS.md`, `PROFILE.md`, `STATE.md`, 
 
 As soon as you have **two or more repos** (or multiple AI bots reading your work), duplicating status and decisions across repos causes drift. Switch to the **hub-and-spoke ("brain") pattern**:
 
-1. **One private `brain-hub` repo** owns all shared profile/privacy rules (`PROFILE.md`), cross-project status (`STATE.md`), settled decisions (`DECISIONS.md`), per-track summaries (`tracks/`), and bot write boundaries (`bots/`).
-2. **Each satellite code repo** keeps **technical truth only** (`AGENTS.md`, deploy docs, and repo-local engineering notes) and starts `AGENTS.md` with a 3-line pointer to the central brain repo.
+1. **One private `brain-hub` repo** owns all shared profile/privacy rules (`PROFILE.md`), cross-project status (`STATE.md`), settled decisions (`DECISIONS.md`), optional dated bot reports (`tracks/`), and bot write boundaries (`bots/`).
+2. **Each satellite code repo** keeps technical documentation and a pointer to the private hub README. Do not initialize a second profile, status log or decision log for the same facts.
 3. **Never copy private business, legal, or personal context into public code repos.** Update it once in the brain repo so every bot and coding agent reads the same ground truth.
 
 ---
@@ -40,9 +40,9 @@ As soon as you have **two or more repos** (or multiple AI bots reading your work
 
 ---
 
-## Standard 5-Bullet Session Closeout Prompt
+## Optional 5-Bullet Session Closeout Prompt
 
-Paste this at the end of any work session before switching tools, devices, or chat threads:
+Use this when a handoff would help. A chat summary is not a second permanent log. If nothing changed, no file edit is needed.
 
 ```text
 Before we wrap up, give me a concise 5-bullet session closeout:
@@ -50,7 +50,7 @@ Before we wrap up, give me a concise 5-bullet session closeout:
 2. New decisions / pivots — any settled choices and why we made them.
 3. Current blockers / open questions — anything waiting on input or external setup.
 4. Next action — the single concrete step to start the next session.
-5. Target file & ready-to-paste update — exact updated snippet for STATE.md (and a dated bullet for DECISIONS.md, if applicable).
+5. What to save — name the one source for each change and flag unsynced work. Skip unchanged files. In hub mode, use the hub README workspace map; link to details rather than duplicating them in STATE.md.
 ```
 
 ---
